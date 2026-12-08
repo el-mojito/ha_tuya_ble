@@ -1,0 +1,57 @@
+category: jtmspro
+product_id: 3xxq8we8
+entities:
+  number:
+    - dp_id: 36 ??
+      translation_key: auto_lock_time
+      icon: mdi:lock-clock
+      unit: s
+      min_value: 1
+      max_value: 1800
+      step: 1
+      entity_category: config
+      dp_type: 2 ??
+  select:
+    - dp_id: 31 ??
+      translation_key: beep_volume
+      icon: mdi:volume-high
+      options: [mute, normal]
+      entity_category: config
+      dp_type: 4 ??
+  sensor:
+    - dp_id: 21
+      translation_key: alarm_lock
+      device_class: enum
+      options:
+        - wrong_finger
+        - wrong_card
+        - low_battery
+        - power_off
+        - shock
+    - dp_id: 12
+      translation_key: unlock_fingerprint
+      name: Fingerprint unlock
+      icon: mdi:fingerprint
+      entity_category: diagnostic
+    - dp_id: 15
+      translation_key: unlock_card
+      name: Card unlock
+      icon: mdi:nfc-variant
+      entity_category: diagnostic
+    - dp_id: 19 ???
+      translation_key: unlock_ble
+      name: App unlock
+      icon: mdi:cellphone-key
+      entity_category: diagnostic
+    - dp_id: 8 ??
+      translation_key: battery
+      device_class: battery
+      unit: "%"
+      state_class: measurement
+      entity_category: diagnostic
+  lock:
+    - dp_id: 47
+      translation_key: lock
+      door_dp_id: 40
+device_name: Metzler DS-Z1
+model_name: 3xxq8we8
